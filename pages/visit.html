@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nursery Visit | Aki</title>
+    <meta name="description" content="Design stock bonsai studio site with specimen catalogue, seasonal care guide, nursery visit, studio journal, and a reservation list." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="visit" data-nav="visit">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Walk the greenhouse</p>
+        <h1>A glasshouse, a potting bench, and a yard of slow trees.</h1>
+        <p class="lede">Visits are by appointment Friday to Sunday so we can spend time with you among the trees.</p>
+      </section>
+      <section class="section info-section" aria-label="Nursery Visit">
+        <div class="info-block">
+          <h2>Booking a visit</h2>
+          <p>We open the glasshouse for two-hour windows with a maximum of four visitors. Bring photos of your light and we will suggest a tree that suits.</p>
+          <ul class="info-list"><li>Friday to Sunday, 10:00 to 16:00</li><li>Appointment only</li><li>Reservations held for seven days</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Finding the nursery</h2>
+          <p>We are at the end of Glasshouse Lane behind the old market garden, with a narrow green door and a persimmon sign.</p>
+          <div class="info-cards"><article class="info-card"><h3>Address</h3><p>Aki Nursery, Glasshouse Lane, rear yard.</p></article><article class="info-card"><h3>Transit</h3><p>Garden Gate bus stop, four minutes on foot.</p></article><article class="info-card"><h3>Access</h3><p>Gravel path; step-free from the lane gate.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Care after you leave</h2>
+          <p>Every specimen leaves with a printed care card and a note about its last repotting, feeding, and wiring date. Call the studio if anything looks unusual in the first month.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
