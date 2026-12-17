@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T02:16:55.691266Z",
+  "project": "Aki Bonsai Studio",
+  "packages": [
+    {
+      "id": "task-002-aki-bonsai",
+      "path": "tasks/task-002-aki-bonsai",
+      "revision": 1,
+      "score": 100,
+      "evidence": "17/17",
+      "seal": "c18dea2c94814ce8042c0380068c53fc2f7133836878e0e4ad4e20d6fb0377a6"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 17,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "0e5d9c01649f0988974a6d7ed31d740126dbcaac108b7623e7c41d7b4abba92a"
+}

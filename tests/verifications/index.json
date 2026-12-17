@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Aki Bonsai Studio",
+  "updated_at": "2026-12-17T02:16:55.691266Z",
+  "packages": [
+    {
+      "id": "task-002-aki-bonsai",
+      "path": "tasks/task-002-aki-bonsai",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "c18dea2c94814ce8042c0380068c53fc2f7133836878e0e4ad4e20d6fb0377a6"
+    }
+  ]
+}
