@@ -19,8 +19,8 @@
       "46 cm with pot",
       "Dark stoneware bowl"
     ],
-    "tint": "#dbe6df",
-    "image": "assets/images/items/cascade-juniper.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/cascade-juniper.jpg",
     "facts": [
       [
         "Species",
@@ -77,8 +77,8 @@
       "52 cm with pot",
       "Celadon oval pot"
     ],
-    "tint": "#dde7d6",
-    "image": "assets/images/items/trident-maple.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/trident-maple.jpg",
     "facts": [
       [
         "Species",
@@ -135,8 +135,8 @@
       "58 cm with pot",
       "Unglazed rectangular pot"
     ],
-    "tint": "#d6e1dd",
-    "image": "assets/images/items/black-pine.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/black-pine.jpg",
     "facts": [
       [
         "Species",
@@ -193,8 +193,8 @@
       "38 cm with pot",
       "Cream oval pot"
     ],
-    "tint": "#e0e8db",
-    "image": "assets/images/items/cork-bark-elm.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/cork-bark-elm.jpg",
     "facts": [
       [
         "Species",
@@ -251,8 +251,8 @@
       "26 cm with pot",
       "Small glazed pot"
     ],
-    "tint": "#e4e5d4",
-    "image": "assets/images/items/shohin-azalea.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/shohin-azalea.jpg",
     "facts": [
       [
         "Species",
@@ -309,8 +309,8 @@
       "64 cm with pot",
       "Shallow round pot"
     ],
-    "tint": "#dce6e2",
-    "image": "assets/images/items/literati-cedar.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/literati-cedar.jpg",
     "facts": [
       [
         "Species",
@@ -367,8 +367,8 @@
       "48 cm with pot",
       "Sturdy oval pot"
     ],
-    "tint": "#d8e3d3",
-    "image": "assets/images/items/banyan-ficus.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/banyan-ficus.jpg",
     "facts": [
       [
         "Species",
@@ -425,8 +425,8 @@
       "16 cm tall",
       "Low stoneware tray"
     ],
-    "tint": "#dce6d2",
-    "image": "assets/images/items/moss-tray.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/moss-tray.jpg",
     "facts": [
       [
         "Species",

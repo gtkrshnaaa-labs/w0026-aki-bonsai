@@ -15,7 +15,7 @@
       "Only when the base has character do we lift the tree, root-prune it, and begin the slower work in a training pot."
     ],
     "related": "cascade-juniper",
-    "image": "assets/images/items/cascade-juniper.png"
+    "image": "assets/images/items/cascade-juniper.jpg"
   },
   {
     "slug": "pruning-pines-by-candle",
@@ -30,7 +30,7 @@
       "In autumn we thin the oldest needles so light reaches the inner buds and every pad reads as a distinct cloud."
     ],
     "related": "black-pine",
-    "image": "assets/images/items/black-pine.png"
+    "image": "assets/images/items/black-pine.jpg"
   },
   {
     "slug": "firing-a-bonsai-pot",
@@ -45,7 +45,7 @@
       "We favour matte glazes and unglazed stoneware in dark, celadon, and cream so the tree keeps the attention."
     ],
     "related": "trident-maple",
-    "image": "assets/images/items/trident-maple.png"
+    "image": "assets/images/items/trident-maple.jpg"
   },
   {
     "slug": "a-shohin-spring",
@@ -60,7 +60,7 @@
       "Repotting happens just as buds swell, then the trees rest in bright shade for two weeks."
     ],
     "related": "shohin-azalea",
-    "image": "assets/images/items/shohin-azalea.png"
+    "image": "assets/images/items/shohin-azalea.jpg"
   }
 ];
 })(window.AkiBonsaiApp = window.AkiBonsaiApp || {});

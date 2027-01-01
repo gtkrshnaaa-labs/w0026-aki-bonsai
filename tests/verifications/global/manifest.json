@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T02:16:55.691266Z",
-  "project": "Aki Bonsai Studio",
-  "packages": [
+  "project": "w0026-aki-bonsai",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:21:41.982Z",
+  "screenshots": [
     {
-      "id": "task-002-aki-bonsai",
-      "path": "tasks/task-002-aki-bonsai",
-      "revision": 1,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "c18dea2c94814ce8042c0380068c53fc2f7133836878e0e4ad4e20d6fb0377a6"
+      "id": "01",
+      "file": "screenshots/w0026-aki-bonsai/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 122621,
+      "sha256": "a34ff60743866da87d4aea71111bfe4a3729e7c47a2d2da462b00ad9b5d3047d"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0026-aki-bonsai/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 559479,
+      "sha256": "7b3616bbdd17807d98ff6df4b4a0e570965d484fce8a11eec97168c1143df211"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0026-aki-bonsai/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/specimens.html)",
+      "bytes": 337918,
+      "sha256": "7e5165b5b9ce1c4eb60b4aa9077f154f08341309fb0e2ed5f3d488ddff77ba63"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0026-aki-bonsai/05-detail-desktop.jpg",
+      "label": "Item Detail (Cascade Juniper)",
+      "bytes": 410071,
+      "sha256": "22d6564059c373d639c94932b963c5bd12fa45f8ce1e7eefb0c25ec7f5552e4e"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0026-aki-bonsai/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 405660,
+      "sha256": "0c520934e08474711a643aec16ffa52e2a70f8ad6302760e3122ae11c9ff98be"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0026-aki-bonsai/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/why-we-grow-in-the-ground.html)",
+      "bytes": 255666,
+      "sha256": "33f1b6910f68b838d46053ead44c39318a19be955bc4b4bed1b9e7f06c618219"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0026-aki-bonsai/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 52866,
+      "sha256": "617b94d302a9fc729a5e0d96af613104e10daac7181f44cbe726f8a25a358c6a"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0026-aki-bonsai/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 459587,
+      "sha256": "a92f050fcbd846208061557ea313249a0ef9122524d426f1a86306465f712756"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 10,
-    "tests_total": 10,
-    "accessibility_violations": 0
-  },
-  "seal": "0e5d9c01649f0988974a6d7ed31d740126dbcaac108b7623e7c41d7b4abba92a"
+  "browserErrors": []
 }
